@@ -1,0 +1,65 @@
+.lista-frutas {
+  background: linear-gradient(135deg, rgba(90, 76, 219, 0.15), rgba(0, 0, 0, 0.3));
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 24px;
+  color: #f3f3f3;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.lista-frutas:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.35);
+}
+
+.lista-frutas h2 {
+  margin-bottom: 12px;
+  font-size: 1.4rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  color: #ffffff;
+}
+
+.lista-frutas small {
+  color: #a5a5b3;
+  font-weight: 400;
+}
+
+.lista-frutas ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 10px;
+}
+
+.lista-frutas li {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 10px 12px;
+  text-align: center;
+  font-weight: 500;
+  letter-spacing: 0.4px;
+  color: #ffffff;
+  transition: all 0.2s ease;
+  cursor: default;
+}
+
+.lista-frutas li:hover {
+  background: rgba(91, 124, 255, 0.15);
+  transform: scale(1.05);
+}
+
+@media (max-width: 600px) {
+  .lista-frutas {
+    padding: 18px;
+  }
+
+  .lista-frutas ul {
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+  }
+}

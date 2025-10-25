@@ -1,0 +1,19 @@
+.lista-usuarios {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  padding: 20px;
+  color: #fff;
+}
+
+.lista-usuarios ul {
+  list-style: none;
+  padding: 0;
+}
+
+.lista-usuarios li {
+  margin-bottom: 8px;
+  padding: 6px 10px;
+  border-left: 4px solid #5b7cff;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 6px;
+}

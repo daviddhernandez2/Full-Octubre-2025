@@ -1,0 +1,104 @@
+/* Fuente (opcional): Inter + fallback del sistema */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap');
+
+:root {
+  --bg: #0b0f14;
+  --bg-2: #0f141b;
+  --text: #eaf0f7;
+  --muted: #a7b3c6;
+
+  --card: rgba(255, 255, 255, 0.06);
+  --card-border: rgba(255, 255, 255, 0.12);
+  --blur: saturate(160%) blur(10px);
+
+  --brand: #7aa2ff;
+  --brand-2: #89f7fe;
+  --accent: #fbd38d;
+  --ok: #52d273;
+  --warn: #ffb020;
+
+  --radius: 16px;
+  --radius-lg: 22px;
+  --shadow: 0 12px 40px rgba(0,0,0,.35);
+  --ring: 0 0 0 3px rgba(122, 162, 255, .35);
+}
+
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  color: var(--text);
+  background: radial-gradient(1200px 800px at 20% 10%, #141b25 0%, transparent 60%),
+              radial-gradient(1000px 700px at 90% 10%, rgba(122,162,255,.12) 0%, transparent 60%),
+              linear-gradient(180deg, var(--bg) 0%, var(--bg-2) 100%);
+}
+
+/* main wrapper general (ya lo usas en App.jsx) */
+main {
+  max-width: 1050px;
+  margin: 48px auto;
+  padding: 0 20px;
+  display: grid;
+  gap: 24px;
+}
+
+/* Títulos */
+h2 {
+  font-size: 1.15rem;
+  letter-spacing: 0.2px;
+  margin: 0 0 12px;
+  font-weight: 800;
+}
+
+/* Tarjetas base */
+.card {
+  background: var(--card);
+  -webkit-backdrop-filter: var(--blur);
+  backdrop-filter: var(--blur);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-lg);
+  padding: 18px;
+  box-shadow: var(--shadow);
+}
+
+/* Utilidades */
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0,1fr));
+  gap: 14px;
+}
+
+.center {
+  display: grid; place-items: center;
+}
+
+.muted { color: var(--muted); }
+
+/* Enlaces (por si los usas) */
+a {
+  color: var(--brand-2);
+  text-decoration: none;
+}
+a:hover { text-decoration: underline; }
+
+/* Scrollbar sutil */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb {
+  background: rgba(255,255,255,.15);
+  border-radius: 999px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}

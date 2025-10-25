@@ -1,0 +1,54 @@
+/* src/components/ArticulosDestacados/ArticulosDestacados.css */
+.articulos-destacados {
+  background: linear-gradient(135deg, rgba(91, 124, 255, 0.12), rgba(0, 0, 0, 0.35));
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 24px;
+  color: #f3f3f3;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+}
+
+.articulos-destacados header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.articulos-destacados h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+padding-right: 15px;
+
+}
+
+.articulos-destacados .contador {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.articulos-destacados  span{
+
+  background: #5b7cff;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 6px 10px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+
+}
+
+
+
+.articulos-destacados button:hover {
+  background: #708cff;
+}
+
+.articulos-destacados .grid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+}

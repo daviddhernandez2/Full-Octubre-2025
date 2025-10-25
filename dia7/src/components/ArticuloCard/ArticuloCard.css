@@ -1,0 +1,25 @@
+/* src/components/ArticuloCard/ArticuloCard.css */
+.articulo-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 14px;
+  padding: 16px 20px;
+  color: #fff;
+  transition: all 0.25s ease;
+}
+
+.articulo-card:hover {
+  transform: translateY(-3px);
+  background: rgba(91, 124, 255, 0.12);
+}
+
+.articulo-card h3 {
+  margin-bottom: 8px;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.articulo-card p {
+  color: #cfcfe2;
+  line-height: 1.4;
+}

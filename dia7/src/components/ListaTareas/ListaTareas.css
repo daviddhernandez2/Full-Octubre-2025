@@ -1,0 +1,87 @@
+.lista-tareas {
+  background: linear-gradient(135deg, rgba(91, 124, 255, 0.12), rgba(0, 0, 0, 0.35));
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 24px;
+  color: #f3f3f3;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.lista-tareas:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.35);
+}
+
+.lista-tareas h2 {
+  margin-bottom: 16px;
+  font-size: 1.4rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  color: #ffffff;
+}
+
+.lista-tareas ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.lista-tareas li {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 12px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #ffffff;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.lista-tareas li:hover {
+  background: rgba(91, 124, 255, 0.15);
+  transform: scale(1.02);
+}
+
+.lista-tareas li.done {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.badge-estado {
+  padding: 6px 10px;
+  border-radius: 10px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.badge-estado.completada {
+  background: rgba(60, 255, 140, 0.15);
+  border-color: rgba(60, 255, 140, 0.4);
+  color: #6fffbc;
+}
+
+.badge-estado.pendiente {
+  background: rgba(255, 76, 76, 0.15);
+  border-color: rgba(255, 76, 76, 0.4);
+  color: #ff9a9a;
+}
+
+@media (max-width: 600px) {
+  .lista-tareas {
+    padding: 18px;
+  }
+
+  .lista-tareas li {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+}

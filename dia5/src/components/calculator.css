@@ -1,0 +1,138 @@
+/* --- Contenedor principal --- */
+
+
+
+.calculator {
+  /* From https://css.glass */
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  width: 360px;
+  max-width: 92vw;
+  margin: 72px auto;
+  padding: 24px 24px 32px;
+  border-radius: 24px;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+}
+
+.calculator h2 {
+  display: none;
+}
+
+/* --- Pantalla --- */
+.calc-display {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 16px;
+  padding: 18px 14px 10px;
+  margin-bottom: 18px;
+  min-height: 88px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.display-result {
+  font-size: 44px;
+  line-height: 1.1;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: #ffffff;
+}
+
+.display-exp {
+  font-size: 14px;
+  color: #8ea0bf;
+  margin-top: 4px;
+}
+
+/* --- Grid de botones --- */
+.calc-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+
+/* Botones base (neumorfismo) */
+.btn {
+  height: 64px;
+  border: none;
+  border-radius: 16px;
+  font-size: 18px;
+  font-weight: 600;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  cursor: pointer;
+  transition: transform .06s ease, box-shadow .06s ease;
+}
+
+.btn:active {
+  transform: translateY(1px);
+  box-shadow: inset 4px 4px 8px rgba(34, 60, 136, 0.15),
+    inset -4px -px 8px rgba(255, 255, 255, 0.581);
+}
+
+/* Operadores */
+.btn-operator {
+  color: #40004c;
+}
+
+/* Control (C / DEL) */
+.btn-ctrl {
+  color: #40004c;
+}
+
+/* Igual */
+.btn-equal {
+  color: #fff;
+  background: linear-gradient(30deg in oklch shorter hue,
+      oklch(58.396% 0.29436 310.698) 0%,
+      oklch(61.479% 0.30453 314.014));
+}
+
+/* Responsivo */
+@media (max-width: 380px) {
+  .btn {
+    height: 40px;
+    font-size: 13px;
+  }
+
+  .display-result {
+    font-size: 38px;
+  }
+}
+
+.blob {
+  width: clamp(100px, min(100dvh, 100dvw), 480px);
+  aspect-ratio: 1;
+  border-radius: 100%;
+  position: absolute;
+  opacity: 0.4;
+  filter: blur(25px);
+} 
+
+body {
+  background: linear-gradient(45deg,
+      oklch(0 0.3 300) 10%,
+      oklch(0.15 0.3 300) 50%);
+}
+
+.blob {
+  background: linear-gradient(30deg in oklch shorter hue,
+      oklch(0.4 0.4 300) 10%,
+      oklch(0.7 0.4 330));
+
+  box-shadow: 1rem 1rem 50px #000a;
+}
