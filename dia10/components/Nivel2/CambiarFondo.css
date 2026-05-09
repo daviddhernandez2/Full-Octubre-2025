@@ -1,0 +1,26 @@
+.card-fondo {
+  background: rgba(0, 0, 0, 0.4);
+  color: white;
+  border-radius: 12px;
+  padding: 30px;
+  max-width: 400px;
+  margin: 40px auto;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(6px);
+}
+
+.card-fondo h2 {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  color: #a5b4fc;
+}
+
+.color-actual {
+  font-size: 1.2rem;
+  background: #1e293b;
+  padding: 10px 20px;
+  border-radius: 10px;
+  display: inline-block;
+  color: #93c5fd;
+}

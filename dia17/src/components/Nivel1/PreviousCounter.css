@@ -1,0 +1,84 @@
+.prev-card {
+  background: #020617;
+  border-radius: 16px;
+  padding: 20px 24px;
+  margin-bottom: 20px;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  box-shadow: 0 18px 45px rgba(15, 23, 42, 0.75);
+}
+
+.prev-card__title {
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+}
+
+.prev-card__description {
+  font-size: 0.9rem;
+  color: #9ca3af;
+  margin-bottom: 16px;
+}
+
+.prev-card__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.prev-card__box {
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 1px solid rgba(148, 163, 184, 0.3);
+  background: radial-gradient(circle at top left, #111827, #020617 55%);
+}
+
+.prev-card__box--current {
+  border-color: rgba(56, 189, 248, 0.7);
+  box-shadow: 0 0 20px rgba(56, 189, 248, 0.25);
+}
+
+.prev-card__box--previous {
+  border-color: rgba(244, 114, 182, 0.7);
+  box-shadow: 0 0 20px rgba(244, 114, 182, 0.25);
+}
+
+.prev-card__label {
+  display: block;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #9ca3af;
+  margin-bottom: 4px;
+}
+
+.prev-card__number {
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.prev-card__button {
+  margin-top: 4px;
+  padding: 10px 18px;
+  border-radius: 999px;
+  border: none;
+  background: linear-gradient(135deg, #a855f7, #ec4899);
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  font-size: 0.95rem;
+  white-space: nowrap;
+  transition: transform 0.15s ease, box-shadow 0.15s ease,
+    opacity 0.15s ease;
+  box-shadow: 0 8px 20px rgba(236, 72, 153, 0.55);
+}
+
+.prev-card__button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 28px rgba(236, 72, 153, 0.7);
+}
+
+.prev-card__button:active {
+  transform: translateY(0);
+  box-shadow: 0 4px 12px rgba(236, 72, 153, 0.4);
+  opacity: 0.9;
+}

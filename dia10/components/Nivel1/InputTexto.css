@@ -1,0 +1,40 @@
+.card-input {
+  background: #0f172a;
+  color: white;
+  border-radius: 12px;
+  padding: 30px;
+  max-width: 400px;
+  margin: 40px auto;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+.card-input h2 {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  color: #a5b4fc;
+}
+
+.campo {
+  width: 80%;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #334155;
+  background: #1e293b;
+  color: white;
+  font-size: 1rem;
+}
+
+.resultado {
+  margin-top: 20px;
+  font-size: 1rem;
+  background: #1e293b;
+  padding: 8px 12px;
+  border-radius: 10px;
+  display: inline-block;
+}
+
+.resultado span {
+  color: #a5b4fc;
+  margin-right: 6px;
+}

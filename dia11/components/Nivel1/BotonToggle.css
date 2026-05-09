@@ -1,0 +1,22 @@
+.btn {
+  border: none;
+  padding: 12px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color .25s, color .25s, transform .12s;
+}
+
+.btn:active {
+  transform: scale(.98);
+}
+
+.btn--off {
+  background: #ececec;
+  color: #333;
+}
+
+.btn--on {
+  background: #4caf50;
+  color: #fff;
+}

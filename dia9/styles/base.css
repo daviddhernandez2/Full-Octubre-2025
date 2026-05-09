@@ -1,0 +1,95 @@
+:root {
+  --bg: #0f1115;
+  --card: #161a22;
+  --text: #e6e6e6;
+  --muted: #a0a6b2;
+  --accent: #7c5cff;
+  --ok: #1bc47d;
+  --warn: #ffcc00;
+  --danger: #ff5c7a;
+  --border: #262b36;
+}
+
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; }
+body {
+  margin: 0;
+  background: radial-gradient(1200px 700px at 30% -10%, #1a1f2b 0%, #0f1115 50%, #0b0d11 100%);
+  color: var(--text);
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Inter, "Helvetica Neue", Arial, "Apple Color Emoji", "Segoe UI Emoji";
+}
+
+.app {
+  max-width: 980px;
+  margin: 32px auto;
+  padding: 24px;
+}
+
+.grid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.card {
+  background: linear-gradient(180deg, rgba(255,255,255,0.02) 0, rgba(255,255,255,0.01) 100%), var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 18px;
+  box-shadow: 0 10px 35px rgba(0,0,0,0.25);
+}
+
+h1, h2 { margin: 0 0 12px; }
+h1 { font-size: 28px; }
+h2 { font-size: 20px; color: var(--muted); }
+ul { padding-left: 18px; margin: 8px 0; }
+
+.btn {
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: var(--accent);
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: transform .06s ease, opacity .2s ease;
+}
+.btn:active { transform: translateY(1px) scale(.99); opacity: .9; }
+
+.row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+
+.badge {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 8px;
+  font-size: 12px;
+  border: 1px solid var(--border);
+  background: rgba(255,255,255,.04);
+  color: var(--muted);
+}
+
+.ok { color: var(--ok); }
+.warn { color: var(--warn); }
+.danger { color: var(--danger); }
+
+.avatar {
+  width: 72px; height: 72px;
+  border-radius: 50%;
+  border: 2px solid var(--border);
+  object-fit: cover;
+  background: #0a0d12;
+}
+
+.alerta {
+  border: 1px solid var(--border);
+  border-left: 6px solid var(--warn);
+  background: rgba(255, 204, 0, 0.07);
+  padding: 12px 14px;
+  border-radius: 10px;
+}
+
+.caja {
+  border: 1px dashed var(--border);
+  border-radius: 14px;
+  padding: 14px;
+  background: rgba(255,255,255,0.02);
+}

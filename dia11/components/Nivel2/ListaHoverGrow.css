@@ -1,0 +1,14 @@
+.hoverlist { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+.hoverlist__item {
+  padding: 12px 14px;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  background: #fafafa;
+  transition: transform .18s, background-color .18s, color .18s, box-shadow .18s;
+}
+.hoverlist__item:hover {
+  transform: scale(1.04);
+  background: #fff3cd; /* amarillo suave */
+  color: #7a5a00;
+  box-shadow: 0 10px 20px rgba(0,0,0,.06);
+}

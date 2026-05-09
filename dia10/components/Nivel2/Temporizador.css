@@ -1,0 +1,25 @@
+.card-timer {
+  background: #0f172a;
+  color: white;
+  border-radius: 12px;
+  padding: 30px;
+  max-width: 400px;
+  margin: 40px auto;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+.card-timer h2 {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  color: #a5b4fc;
+}
+
+.tiempo {
+  font-size: 2rem;
+  font-weight: bold;
+  background: #1e293b;
+  padding: 10px 20px;
+  border-radius: 10px;
+  display: inline-block;
+}

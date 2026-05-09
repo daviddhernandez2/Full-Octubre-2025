@@ -1,0 +1,140 @@
+/* Variables por modo */
+.app.light {
+    --bg: #f7f7f8;
+    --card: #ffffff;
+    --text: #1e1e1e;
+    --muted: #6b7280;
+    --primary: #2563eb;
+    --border: #e6e6e6;
+    --link: #1d4ed8;
+}
+
+.app.dark {
+    --bg: #0f1115;
+    --card: #161a22;
+    --text: #e5e7eb;
+    --muted: #9aa4b2;
+    --primary: #60a5fa;
+    --border: #232838;
+    --link: #93c5fd;
+}
+
+/* Transiciones solo cuando hay animación */
+.app.animated * {
+    transition:
+        background-color .28s ease,
+        color .28s ease,
+        border-color .28s ease,
+        transform .2s ease;
+}
+
+.app.animated .card {
+    transform: scale(.4);
+}
+
+
+/* Layout */
+.app {
+    background: var(--bg);
+    color: var(--text);
+    border-radius: 14px;
+    padding: 16px;
+}
+
+.app__header {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 14px;
+}
+
+.controls {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    border: 1px solid var(--border);
+    background: var(--card);
+    color: var(--text);
+    padding: 8px 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.btn--on {
+    background: var(--primary);
+    color: #fff;
+    border-color: var(--primary);
+}
+
+.btn--off {
+    opacity: .9;
+}
+
+.app__content {
+    display: grid;
+    gap: 16px;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+/* Tarjetas / elementos de ejemplo */
+.card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 16px;
+    box-shadow: 0 8px 28px rgba(0, 0, 0, .06);
+}
+
+.card h4 {
+    margin: 0 0 8px 0;
+}
+
+.card p {
+    color: var(--muted);
+}
+
+.link {
+    color: var(--link);
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 1px dashed currentColor;
+}
+
+.grid-demo {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+}
+
+.pill {
+    text-align: center;
+    padding: 10px 12px;
+    border-radius: 999px;
+    background: linear-gradient(180deg, var(--card), rgba(0, 0, 0, 0) 180%);
+    border: 1px solid var(--border);
+}
+
+/* Responsivo */
+@media (max-width: 640px) {
+    .app {
+        padding: 12px;
+    }
+
+    .app__header h3 {
+        font-size: 16px;
+    }
+
+    .btn {
+        padding: 8px 10px;
+        font-size: 14px;
+    }
+
+    .grid-demo {
+        grid-template-columns: 1fr;
+    }
+}

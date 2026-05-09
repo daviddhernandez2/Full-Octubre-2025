@@ -1,0 +1,61 @@
+.scroll-card {
+  background: #020617;
+  border-radius: 16px;
+  padding: 20px 24px;
+  margin-bottom: 20px;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  box-shadow: 0 18px 45px rgba(15, 23, 42, 0.75);
+}
+
+.scroll-card__title {
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+}
+
+.scroll-card__description {
+  font-size: 0.9rem;
+  color: #9ca3af;
+  margin-bottom: 16px;
+}
+
+.scroll-card__container {
+  max-height: 180px;
+  overflow-y: auto;
+  border-radius: 12px;
+  border: 1px solid rgba(148, 163, 184, 0.4);
+  padding: 10px 12px;
+  background: radial-gradient(circle at top, #111827, #020617 50%);
+  margin-bottom: 12px;
+}
+
+.scroll-card__line {
+  font-size: 0.9rem;
+  color: #e5e7eb;
+  margin: 4px 0;
+}
+
+.scroll-card__line:nth-child(odd) {
+  color: #9ca3af;
+}
+
+.scroll-card__button {
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: none;
+  background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, opacity 0.15s ease;
+  box-shadow: 0 8px 20px rgba(56, 189, 248, 0.55);
+}
+
+.scroll-card__button:hover {
+  transform: translateY(-1px);
+}
+
+.scroll-card__button:active {
+  transform: translateY(0);
+  opacity: 0.9;
+}

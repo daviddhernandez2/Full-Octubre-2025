@@ -1,0 +1,29 @@
+.card-alerta {
+    background: #0f172a;
+    color: #fff;
+    border-radius: 12px;
+    padding: 30px;
+    max-width: 400px;
+    margin: 40px auto;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, .4);
+}
+
+.card-alerta h2 {
+    color: #a5b4fc;
+    margin-bottom: 16px;
+    font-size: 1.2rem;
+}
+
+.btn-alerta {
+    padding: 10px 20px;
+    border-radius: 10px;
+    background: #22c55e;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-alerta:hover {
+    background: #15803d;
+}

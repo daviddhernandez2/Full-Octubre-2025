@@ -51,30 +51,57 @@ array = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100];
 const string = array.join(',');
 console.log(string);
 
-// Ejercicio 10: Separa el string y vuelve a convertirlo en array usando .split()
+//Ejercicio 10: Separa el string y vuelve a convertirlo en array usando .split()
 console.log("\nSepara el string y vuelve a convertirlo en array usando .split()");
 const array2 = string.split(',');
 console.log(array2);
 
+//NIVEL 2 — Recorrer, modificar y buscar
 
-// Ejercicio 11: Recorre el array y modifica cada valor, añadiéndole algo 
+// Ejercicio 10: Recorre el array e imprime cada valor + posición
 
-// Ejercicio 12: Busca un valor en el array usando .includes() o .indexOf().
+console.log("\nRecorre el array e imprime cada valor + posición)");
+array2.forEach((valor, indice) => {
+  console.log(`Posición ${indice}: ${valor}`);
+});
 
-
-// Ejercicio 13: Filtra algunos elementos del array usando .filter()
-console.log("\nFiltra algunos elementos del array usando .filter()");
-let arrayNumero = [
-    { numero: '3', nombre: 'tres' },
-    { numero: '2', nombre: 'dos' },
-    { numero: '1', nombre: 'uno' },
-
-]
-
-let filtrar = arrayNumero.filter(resultado => resultado.nombre==='dos');
-console.log(filtrar);
+// Ejercicio 11:  Recorre y modifica cada valor
+console.log("\n Recorre y modifica cada valor)");
+array2.forEach((valor, indice) => {
+  console.log(`Nuevo valor: ${valor} modificado`);
+});
 
 
-// Ejercicio 14: Deconstruye el array en variables individuales. Muestra cada variable por consola en un console.log distinto.
+// Ejercicio 13:  Busca un valor (.includes o .indexOf)
+console.log("\n Busca un valor (.includes o .indexOf)");
+console.log(array2.includes("40"));
+console.log(array2.indexOf("40"));
 
-// Ejercicio 15: Investiga y practica ejemplos de Spread Syntax (...). Completa y ejecuta ejemplos que combinen arrays o copien datos.
+// Ejercicio 14:  Filtra elementos (.filter)
+console.log("\n  Filtra elementos (.filter))");
+const mayoresDe50 = array2.filter((valor) => Number(valor) > 50);
+console.log(mayoresDe50);
+
+// NIVEL 3 — Desestructuración y Spread
+
+// Ejercicio 14: Deconstruye el array en variables
+console.log("\n  Deconstruye el array en variables");
+const [a, b, c, d] = array2;
+console.log(a);
+console.log(b);
+console.log(c);
+console.log(d);
+
+//Ejercicio 15: Spread Syntax — copiar y combinar arrays
+console.log("\n  Spread Syntax — copiar");
+
+const copia = [...array2];
+console.log(copia);
+
+console.log("\n  Spread Syntax — combinar");
+const combinado = [...array2, ...array];
+console.log(combinado);
+
+console.log("\n  Spread Syntax - Añadir elementos sin mutar el original");
+const extendido = [...array2, "nuevo"];
+console.log(extendido);
